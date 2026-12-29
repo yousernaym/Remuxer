@@ -21,7 +21,7 @@ because the MonoGame and libsidplayfp licenses conflict. The launch site is
    `endProcessing`, `closeLib`).
 2. **libRemuxer/** (nested submodule) — the native C++ engine wrapping the vendored format libraries
    **libsidplayfp** 3.0.1 (+ its split-out ReSIDfp engine **libresidfp** 1.0.2) and **libopenmpt** (which in
-   turn pulls in mpg123/ogg/vorbis). libopenmpt handles both tracker-module note extraction and audio
+   turn pulls in mpg123/ogg/vorbis/zlib). libopenmpt handles both tracker-module note extraction and audio
    rendering. All of these are included as projects in the repo-root `VisualMusic.sln`.
 
 ## CLI contract
